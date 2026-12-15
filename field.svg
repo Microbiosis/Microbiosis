@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="310" viewBox="0 0 850 310" role="img" aria-labelledby="title desc">
+<title id="title">Microbiosis：观察方向反了</title>
+<desc id="desc">深墨蓝背景，一只柠檬黄色的单细胞生物把望远镜朝向屏幕外，偷偷观察访客。</desc>
+<defs>
+  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#18283f"/><stop offset="1" stop-color="#0b1423"/></linearGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#92a5c0" stroke-opacity=".15"/></pattern>
+  <clipPath id="lens"><circle cx="208" cy="156" r="112"/></clipPath>
+</defs>
+<rect x="1" y="1" width="848" height="308" rx="30" fill="url(#night)" stroke="#34465f" stroke-width="2"/>
+<g clip-path="url(#lens)">
+  <rect x="96" y="44" width="224" height="224" fill="#101c2e"/><rect x="96" y="44" width="224" height="224" fill="url(#grid)"/>
+  <path d="M98 156h220m-110-110v220" stroke="#b4c0d5" stroke-opacity=".18" stroke-dasharray="3 5"/>
+  <g fill="#8da4bf" opacity=".7"><circle cx="148" cy="111" r="2"/><circle cx="245" cy="86" r="2"/><circle cx="280" cy="201" r="2"/><circle cx="128" cy="185" r="2"/><circle cx="257" cy="224" r="1.5"/></g>
+  <path d="M152 155c-2-24 13-41 35-43 9-1 19 2 25 8 9 5 22 5 29 14 9 11 7 20 3 32-4 11 0 22-12 33-12 10-24 4-34 7-14 4-29 0-36-12-8-13-20-23-10-39Z" fill="#ecf585" stroke="#f7fbb2" stroke-width="2"/>
+  <path d="M165 174c5 15 18 23 30 19" fill="none" stroke="#bbc953" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="201" cy="143" rx="10" ry="12" fill="#fffed1"/><circle cx="204" cy="142" r="4.5" fill="#172337"/>
+  <path d="M189 159c5 4 10 4 15 1" fill="none" stroke="#627729" stroke-linecap="round" stroke-width="2"/>
+  <g transform="rotate(-15 225 145)">
+    <path d="m211 140 39-4 1 15-40-3z" fill="#748fb3" stroke="#13263e" stroke-width="2"/>
+    <rect x="247" y="134" width="12" height="19" rx="4" fill="#82cbfb" stroke="#13263e" stroke-width="2"/>
+    <ellipse cx="256" cy="143.5" rx="3" ry="6" fill="#dcf3ff"/>
+    <path d="M264 140l16-3m-16 8 13 3" stroke="#99dcff" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</g>
+<circle cx="208" cy="156" r="116" fill="none" stroke="#667a98" stroke-width="2"/>
+<circle cx="208" cy="156" r="126" fill="none" stroke="#536884" stroke-width="1" stroke-dasharray="2 9"/>
+<g fill="none" stroke="#a2b5d0" stroke-width="2" stroke-linecap="round"><path d="M71 57V39h19m237 0h19v18M71 253v18h19m237 0h19v-18"/></g>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+  <circle cx="397" cy="96" r="4" fill="#eef78c"/>
+  <text x="413" y="100" fill="#ccdbef" font-size="15" letter-spacing="2">FIELD NOTES / 001</text>
+  <text x="392" y="156" fill="#f6f9ff" font-size="48" font-weight="750" letter-spacing="-2">MICROBIOSIS</text>
+  <text x="394" y="195" fill="#edf68b" font-size="18" letter-spacing="1.6">THE LENS LOOKS BACK.</text>
+  <path d="M396 231h295" stroke="#4d617e"/>
+  <text x="396" y="253" fill="#aabbd4" font-size="12" letter-spacing="1.4">SPECIMEN: VISITOR (?)</text>
+</g>
+</svg>
